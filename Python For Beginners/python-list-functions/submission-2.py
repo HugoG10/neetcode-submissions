@@ -1,0 +1,32 @@
+from typing import List # this is used to add type hints for List type
+
+def get_sum(nums: List[int]) -> int:
+    total_sum = 0
+    for i in range(len(nums)): # used index based looping
+        total_sum += nums[i]
+    return total_sum
+
+def get_min(nums: List[int]) -> int:
+    curMin = nums[0]
+
+    for num in nums:
+        if num <= curMin:
+            curMin = num
+    return curMin
+
+def get_max(nums: List[int]) -> int:
+    curMax = nums[0]
+    for num in nums:
+        if num >= curMax:
+            curMax = num
+    return curMax
+
+# do not modify below this line
+print(get_sum([1, 2, 3, 4, 5]))
+print(get_sum([5, 4, 5, 6]))
+
+print(get_min([7, 3, 4, 5]))
+print(get_min([5, 4, 5, 6]))
+
+print(get_max([7, 3, 4, 5]))
+print(get_max([5, 4, 5, 6]))
